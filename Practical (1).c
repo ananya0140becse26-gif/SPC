@@ -1,3 +1,4 @@
+// Program: Printing an Inverted Right-Angled Star Pattern
 #include <stdio.h>
 
 int main() {
